@@ -55,7 +55,15 @@ A modern Android e-commerce application built with Jetpack Compose, following Cl
 
 ## 📱 Screenshots
 
-*Screenshots will be added here*
+<img width="400" height="864" alt="Ekran görüntüsü 2025-08-05 170223" src="https://github.com/user-attachments/assets/dc9d9029-8892-4994-8ef8-aba78f4bbd6d" />
+<img width="406" height="864" alt="Ekran görüntüsü 2025-08-05 170207" src="https://github.com/user-attachments/assets/6fc24f23-fc6e-43f9-abb0-5266be7e2dee" />
+<img width="405" height="863" alt="Ekran görüntüsü 2025-08-05 170152" src="https://github.com/user-attachments/assets/f0072a21-0d6d-46dc-a2a1-6119726c49e5" />
+<img width="406" height="870" alt="Ekran görüntüsü 2025-08-05 170133" src="https://github.com/user-attachments/assets/a6617778-7583-4c35-8554-aa08c480aa00" />
+<img width="407" height="869" alt="Ekran görüntüsü 2025-08-05 170100" src="https://github.com/user-attachments/assets/7d46d086-651b-4d1d-bea3-da08ec237901" />
+<img width="409" height="865" alt="Ekran görüntüsü 2025-08-05 170044" src="https://github.com/user-attachments/assets/392cd48e-c1cb-4729-826e-4f25672f4305" />
+<img width="410" height="866" alt="Ekran görüntüsü 2025-08-05 170003" src="https://github.com/user-attachments/assets/8fef5e6c-7997-4c4b-866f-28f7af4d1a25" />
+<img width="415" height="868" alt="Ekran görüntüsü 2025-08-05 165931" src="https://github.com/user-attachments/assets/0564560c-ef78-4f5e-a404-ea4b9a5f65fe" />
+
 
 ## 🏗 Project Structure
 
