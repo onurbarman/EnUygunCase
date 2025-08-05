@@ -1,3 +1,53 @@
 <resources>
     <string name="app_name">EnUygunCase</string>
+
+    <string name="top_bar_home_title">Products</string>
+    <string name="top_bar_detail_title">Product Detail</string>
+    <string name="top_bar_cart_title">Cart</string>
+    <string name="top_bar_checkout_title">Checkout</string>
+    <string name="top_bar_favorites_title">Favorites</string>
+    <string name="top_bar_orders_title">Orders</string>
+
+    <string name="navigation_route_detail">Detail</string>
+
+    <string name="bottom_navigation_home">Home</string>
+    <string name="bottom_navigation_favorites">Favorites</string>
+    <string name="bottom_navigation_cart">Cart</string>
+    <string name="bottom_navigation_orders">Orders</string>
+
+    <string name="price">%s $</string>
+
+    <string name="content_description_product_thumbnail">Product Thumbnail</string>
+    <string name="minus_sign">-</string>
+    <string name="plus_sign">+</string>
+    <string name="content_description_delete_icon">Delete Icon</string>
+    <string name="price_label">Price:</string>
+    <string name="button_title_checkout">Checkout</string>
+    <string name="toast_product_removed_from_cart">Product removed from cart</string>
+    <string name="label_name">Name</string>
+    <string name="label_email">Email</string>
+    <string name="label_phone">Phone</string>
+    <string name="button_title_pay">Pay</string>
+    <string name="toast_order_placed">Order placed successfully!</string>
+    <string name="content_description_favorite_icon">favorite icon</string>
+    <string name="button_title_add_to_cart">Add to Cart</string>
+    <string name="toast_product_removed_from_favorites">Product removed from favorites</string>
+    <string name="toast_product_added_to_favorites">Product added to favorites</string>
+    <string name="toast_product_added_to_cart">Product added to cart</string>
+    <string name="content_description_add_to_cart">Add to cart</string>
+    <string name="content_description_clear">clear</string>
+    <string name="placeholder_search_products">Search Products</string>
+    <string name="title_filter">Filter</string>
+    <string name="title_sort">Sort</string>
+    <string name="default_filter_value">All</string>
+    <string name="default_sorting_option_value">Default</string>
+
+    <string-array name="sorting_options">
+        <item>Default</item>
+        <item>Title: Ascending</item>
+        <item>Title: Descending</item>
+        <item>Price: Low to High</item>
+        <item>Price: High to Low</item>
+    </string-array>
+
 </resources>
